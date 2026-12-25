@@ -1,0 +1,19 @@
+.container { border: 2px solid #000; padding: 5px; width: 90%; }
+
+/* block: full-width header */
+header { display: block; background: lightgray; text-align: center; padding: 8px; font-size: 14px; }
+
+/* inline: text within a line */
+.highlight { display: inline; color: red; }
+
+/* inline-block: horizontal menu items that keep block features */
+.menu1 a { display: inline-block; background: lightblue; padding: 5px 8px;
+           margin: 8px 4px 0 0; text-decoration: none; color: #223; font-size: 13px; }
+
+/* float: links side by side */
+.menu2 { overflow: auto; }
+.menu2 a { float: left; background: lightgreen; padding: 5px 8px;
+           margin: 8px 4px 0 0; text-decoration: none; color: #223; font-size: 13px; }
+
+/* clear: prevent overlap after floated elements */
+.clear { clear: both; }
