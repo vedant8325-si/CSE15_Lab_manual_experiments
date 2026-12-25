@@ -1,0 +1,108 @@
+/* Reset default spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  background-color: #ffffff;
+  color: #222222;
+}
+
+/* Navbar Container using Flexbox */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #222222;
+  color: #ffffff;
+  padding: 1rem 2rem;
+}
+
+/* Brand Logo */
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* Navigation Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links li {
+  display: inline-block;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffcc00;
+}
+
+/* Cart and Login Actions */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.nav-actions a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.nav-actions a:hover {
+  color: #ffcc00;
+}
+
+/* Main Welcome Section */
+.content {
+  padding: 2rem;
+}
+
+.content h1 {
+  font-size: 1.8rem;
+  margin-bottom: 0.75rem;
+}
+
+.content p {
+  font-size: 1rem;
+  color: #444444;
+}
+
+/* Media Query for Responsive Design (Tablets & Mobiles) */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-actions {
+    justify-content: center;
+    width: 100%;
+  }
+}
